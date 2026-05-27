@@ -1,4 +1,4 @@
-/// <reference types="node" />
+/ <reference types="node" />
 console.log(process.platform)
     // Output => win32
 console.log(process.arch);
